@@ -1,0 +1,23 @@
+# Node modules and dependencies
+node_modules/
+
+# Environment and config files
+.env
+
+# Sensitive wallet and token files
+wallets.json
+tokens.json
+
+# Build output
+/dist
+/build
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# VSCode settings
+.vscode/
